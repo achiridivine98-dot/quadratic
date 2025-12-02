@@ -1,0 +1,2 @@
+# quadratic
+from NJWEI DIVINE
